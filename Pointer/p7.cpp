@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main()
 {
-    int c = 20;
+    int e = 20;
     int a = 10;
     int *ptr = &a;
 
